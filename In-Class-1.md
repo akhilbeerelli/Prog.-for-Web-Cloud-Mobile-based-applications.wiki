@@ -1,5 +1,5 @@
 A repository has been created in remote git.
-![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/ICP1/Documentation/new%20repository%20creation.JPG)
+![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/ICP/ICP1/Documentation/new%20repository%20creation.JPG)
  Cloned it to local machine.
 ![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/ICP1/Documentation/initial%20commit.JPG)
  Created 2 (Source and Documentation) directories in local GitHub
