@@ -1,6 +1,7 @@
 Objective:
 
 1. Create an app which makes asynchronous calls to the BBC News API and displays the required content. The page should have provision to display news by topic and source.Each result should at least contain headlines and image of their corresponding articles along with timestamp of published article. On clicking the image,the related article must be displayed in a new tab.
+
 Create home page, login, registration and Home pages.
 Welcome Page: This is the home page used in our web application. It has options for user to log into the application or to register, if they are new users.
 ![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/assignments/lab%20assignment2/Task1-news/Documentation/news%20home%20page.JPG)
