@@ -22,6 +22,6 @@ when one of the results is clicked then the page is redirected to the news page 
 A tic tac toe game board is created, there is also a drop down to change the size of the board with a reset button as shown below
 ![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/assignments/lab%20assignment2/Task2-tic%20tac%20toe%20game/Documentation/ttt%20home.JPG)
 Screenshot of O as a winner 
-![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/assignments/lab%20assignment2/Task2-tic%20tac%20toe%20game/Documentation/ttt%20home.JPG)
+![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/assignments/lab%20assignment2/Task2-tic%20tac%20toe%20game/Documentation/ttt%20o%20winner.JPG)
 Screenshot of X as winner 
 ![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/assignments/lab%20assignment2/Task2-tic%20tac%20toe%20game/Documentation/ttt%20x%20winner.JPG)
