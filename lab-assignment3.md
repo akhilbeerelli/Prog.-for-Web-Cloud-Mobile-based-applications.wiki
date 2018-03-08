@@ -30,7 +30,7 @@ And the results for the keyword "sridevi"
 
 When the user types in the screen name in the search box,
 
-![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/assignments/lab%20assignment3/Twitter/Documentation/twitter1.JPG)
+![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/assignments/lab%20assignment3/Twitter/Documentation/twitter1.png)
 
 The page returns a tree populated with the friends' names associated with that screen name.
 The below screenshots shows the retrieved results when the user selects the screen name 
