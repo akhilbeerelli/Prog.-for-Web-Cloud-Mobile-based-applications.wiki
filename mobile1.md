@@ -20,6 +20,7 @@ Forgot password has been implemented
 ![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/mobile%20lab1/Documentation/forgot%20password.JPG)
 
 On clicking Sign Up button user can enter the details and after taking the details app redirects to index page
+
 ![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/mobile%20lab1/Documentation/signup.JPG)
 
 Index page
