@@ -12,3 +12,9 @@ The application detects the status of the eyes whether they are closed or not. I
 ![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/mobile%20lab2/Documentation/homepage.JPG)
 ![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/mobile%20lab2/Documentation/camera%20option.JPG)
 ![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/mobile%20lab2/Documentation/camera.JPG)
+
+Code snippets
+![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/mobile%20lab2/Documentation/count1.JPG)
+![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/mobile%20lab2/Documentation/count2.JPG)
+![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/mobile%20lab2/Documentation/face1.JPG)
+![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/mobile%20lab2/Documentation/face2.JPG)
