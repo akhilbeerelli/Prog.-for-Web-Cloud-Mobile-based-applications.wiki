@@ -24,7 +24,6 @@ valid login:
 ![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/mobile%20lab3/Documentation/login2.jpeg)
 ![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/mobile%20lab3/Documentation/loginInvalid.jpeg)
 Index Page with Rating Feature:
-
 Oncliking submit rating will be stored in firebase Realtime Database and rating will be retrieved when uses login to his account.
 Speech To Text:
 It will ask to tell about yourself and when user clicks on mic, result will be saved in SQLite and whenever user updates “About Yourself” data will be updated
