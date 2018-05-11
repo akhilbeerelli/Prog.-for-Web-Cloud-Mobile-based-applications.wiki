@@ -16,9 +16,13 @@ d) Firebase
 We used firebase for login authentication and rating feature and SQLite for insertion and retrieval Speech to text and text to speech
 welcome page:
 ![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/mobile%20lab3/Documentation/Welcome.jpeg)
+
 Registration:
+
 ![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/mobile%20lab3/Documentation/Register.png)
+
 login screen:
+
 ![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/mobile%20lab3/Documentation/login.jpeg)
 valid login:
 ![](https://github.com/akhilbeerelli/Prog.-for-Web-Cloud-Mobile-based-applications/blob/master/mobile%20lab3/Documentation/login2.jpeg)
